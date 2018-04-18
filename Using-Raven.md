@@ -12,7 +12,8 @@ This is your business object, an ORM mapping entity class, or any other object t
 You can take a look at the test source folder where there is an example of how to define mapping. There is the Schema.java, which is basically a POJO, used as a DTO object (ignore the naming of the class...).
 
 
-`@Mapping(value = Target.class)
+`
+@Mapping(value = Target.class)
 public class Schema {
 
     @MapTo(fieldName = "value")
@@ -26,5 +27,4 @@ public class Schema {
 
     private String valueNotCopied;
 ...
-}
 `

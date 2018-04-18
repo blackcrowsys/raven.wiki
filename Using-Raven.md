@@ -8,3 +8,23 @@ The schema class defines how the class is mapped to another class. Usually, this
 ## Model
 This is your business object, an ORM mapping entity class, or any other object that may contain both data and logic.
 
+# How to Map
+You can take a look at the test source folder where there is an example of how to define mapping. There is the Schema.java, which is basically a POJO, used as a DTO object (ignore the naming of the class...).
+
+
+`@Mapping(value = Target.class)
+public class Schema {
+
+    @MapTo(fieldName = "value")
+    private Integer v1;
+
+    @MapTo(fieldName = "name")
+    private String v2;
+
+    @MapTo(fieldName = "amount", using = Converter.class, fromSchemaMethod = "stringToMoney", toSchemaMethod = "moneyToString")
+    private String amount;
+
+    private String valueNotCopied;
+...
+}
+`

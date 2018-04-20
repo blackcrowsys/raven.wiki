@@ -1,1 +1,0 @@
-If you would like to contribute towards Raven, please feel free to contact us.
